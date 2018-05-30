@@ -1,4 +1,5 @@
-Flora Explora Website
+**Flora Explora Website**
+
 https://www.reddit.com/r/askscience/comments/pi1i5/could_electron_microscopes_ever_be_cheap_and/
 Benchtop SEM costs $20000 for 10000x magnification of a 3 year old decent quality used microscope
 Tabs up the top: Home (below), Science, Progress, Data Collection, Support, Log In
