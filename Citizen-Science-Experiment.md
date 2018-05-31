@@ -109,6 +109,7 @@ For scientists to make breakthroughs and develop more extreme superhydrophobic s
 In order to make breakthroughs and develop better super-hydrophobic surfaces, scientists try and combine rough surface structures with hydrophobic chemical properties – (how to simplify this). To that end, we need every one of you, to go out there and search for materials that have these natural properties. This will help in furthering the development of textured hydrophobic surfaces. ( This answer doesn’t really tackle the question as to why they are looking at contact angles of leaves)]
 
 
+
 (1) 	Neto, C. 3rd Year Advanced Seminar Series: The Nano World Around Us.
 
 (2) 	Ensikat, H. J.; Ditsche-Kuru, P.; Neinhuis, C.; Barthlott, W. Superhydrophobicity in Perfection: The Outstanding Properties of the Lotus Leaf. Beilstein J. Nanotechnol. 2011, 2, 152–161.
