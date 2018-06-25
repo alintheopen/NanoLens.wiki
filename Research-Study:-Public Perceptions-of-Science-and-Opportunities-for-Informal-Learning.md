@@ -1,5 +1,5 @@
 _This page will be updated with details of the results of our research study:_
-_Research Study: Public Perceptions of Science and Opportunities for Informal Learning _
+`_Research Study: Public Perceptions of Science and Opportunities for Informal Learning _`
 
 **Chief Investigator**
 Dr Alice E Williamson, School of Chemistry, University of Sydney
