@@ -1,4 +1,6 @@
-_Tabs up the top: Home (below), Science, Progress, Data Collection, Support, Log In_
+|[Home](https://github.com/alintheopen/NanoLens/wiki)|Science|Progress|Data Collection|Support|Log In|
+|----|-------|--------|---------------|-------|------|
+
 
 
 _5 photos of: People collecting plant samples, people taking photos of plants, people dropping water droplets onto leaf and plant matter surfaces, someone at a desk analysing contact angles using ImageJ, a pair of people in nature – one with a book of plant genera pointing to a part of the plant, and the other at the plant investigating it – On a left-->right image scroll sequence_
