@@ -1,4 +1,5 @@
-_Tabs up the top: Home (below), Science, Progress, Data Collection, Support, Log In_
+|Home|Science|Progress|Data Collection|Support|Log In|
+|----|-------|--------|---------------|-------|------|
 
 
 _On the left: SEM image on a portable monitor of superhydrophobic water droplet on a surface with scientists in lab coats pointing to a specific part of it_
