@@ -1,4 +1,6 @@
-_Tabs up the top: Home (below), Science, Progress, Data Collection, Support, Log In_
+|[Home](https://github.com/alintheopen/NanoLens/wiki)|Science|Progress|[Data Collection](https://github.com/alintheopen/NanoLens/wiki/Your-Experiment-Data)|Support|Log In|
+|----|-------|--------|---------------|-------|------|
+
 
 _On the left: SEM image on a portable monitor of superhydrophobic water droplet on a surface with scientists in lab coats pointing to a specific part of it_
 _On the right:_ Flora Explora lets you in to the scientific community, and teaches you about fundamental properties of surfaces
