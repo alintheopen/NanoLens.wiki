@@ -1,4 +1,4 @@
-[Here](https://docs.google.com/spreadsheets/d/16z4aPhnUORlrX2vOMDjf_42zBRo1DQiBzCn5pvHV2ms/edit#gid=0) is a place for you to record all your data. 
+[Here](https://docs.google.com/spreadsheets/d/16z4aPhnUORlrX2vOMDjf_42zBRo1DQiBzCn5pvHV2ms/edit?usp=sharing) is a place for you to record all your data. 
 
 The data table will look like this:
 [[https://github.com/Stephviolet/Practise/blob/master/screenshot.jpg]]
