@@ -4,6 +4,6 @@ The data table will look like this:
 [[https://github.com/Stephviolet/Practise/blob/master/screenshot.jpg]]
 
 
-Visit [imagej](https://imagej.net/Welcomehttps://imagej.net/Welcome) to calculate the contact angle from your experiment. 
+Visit [imagej](https://imagej.net/Welcome) to calculate the contact angle from your experiment. 
 
 
