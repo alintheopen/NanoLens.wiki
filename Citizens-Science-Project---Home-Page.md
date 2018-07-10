@@ -1,4 +1,4 @@
-|[Home](https://github.com/alintheopen/NanoLens/wiki)|Science|Progress|Data Collection|Support|Log In|
+|[Home](https://github.com/alintheopen/NanoLens/wiki)|Science|Progress|[Data Collection](https://github.com/alintheopen/NanoLens/wiki/Your-Experiment-Data)|Support|Log In|
 |----|-------|--------|---------------|-------|------|
 
 
