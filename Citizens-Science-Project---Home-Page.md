@@ -1,7 +1,8 @@
+## Welcome to Flora Explorer!
+
 |[Home](https://github.com/alintheopen/NanoLens/wiki)|Science|Progress|[Data Collection](https://github.com/alintheopen/NanoLens/wiki/Your-Experiment-Data)|Support|Log In|
 |----|-------|--------|---------------|-------|------|
 
-## Welcome to Flora Explorer!
 
 [[https://github.com/alintheopen/NanoLens/blob/master/video%20screenshot.jpg]]
 _Video:_ [Science is all around us every day, but traditionally the field of research has been reserved only for specialised professionals in their field. However, so many of us (probably including you, too!) have an inherent interest in our environment around us, so why restrict science in this way?
