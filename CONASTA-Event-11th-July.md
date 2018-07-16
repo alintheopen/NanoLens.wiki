@@ -8,7 +8,7 @@ After the talk, the teachers attended each of three activity stations. These sta
 |![flower](https://github.com/alintheopen/NanoLens/blob/master/IMG_6410.jpg)|![Chiara_O_station](https://github.com/alintheopen/NanoLens/blob/master/IMG_6515.jpg)|![drawing](https://github.com/alintheopen/NanoLens/blob/master/IMG_6587.jpg)|
 |---|----|---|
 
-Alice's station demonstrated the procedure people should go through to measure contact angle on various surfaces. This experiments is part of the[Citizen Science Nano Lens Project](https://github.com/alintheopen/NanoLens/wiki/Citizens-Science-Project---Home-Page), where people can make contributions to the [data](https://github.com/alintheopen/NanoLens/wiki/Your-Experiment-Data) relating to superhydrophobic surfaces. Below are some images of Alice carrying out this experiment. 
+Alice's station demonstrated the procedure people should go through to measure contact angle on various surfaces. This experiments is part of the [Citizen Science Nano Lens Project](https://github.com/alintheopen/NanoLens/wiki/Citizens-Science-Project---Home-Page), where people can make contributions to the [data](https://github.com/alintheopen/NanoLens/wiki/Your-Experiment-Data) relating to superhydrophobic surfaces. Below are some images of Alice carrying out this experiment. 
 
 |![Alice_station](https://github.com/alintheopen/NanoLens/blob/master/IMG_6507.jpg)|![Water_drop](https://github.com/alintheopen/NanoLens/blob/master/IMG_6516.jpg)|![waterdrop_surface](https://github.com/alintheopen/NanoLens/blob/master/IMG_6523.jpg)|
 |---|---|---|
