@@ -3,4 +3,3 @@ On the 11th July 2018, some high school teachers from around Australia visited T
 |![Chiara_O_talk](https://github.com/alintheopen/NanoLens/blob/master/IMG_6445.jpg)|![Chiara_N_talk](https://github.com/alintheopen/NanoLens/blob/master/IMG_6457.jpg) |
 |----|------|
 |![alice_talk](https://github.com/alintheopen/NanoLens/blob/master/IMG_6483.jpg)|![audience_talk](https://github.com/alintheopen/NanoLens/blob/master/IMG_6479.jpg)|
-|-------|-------|
